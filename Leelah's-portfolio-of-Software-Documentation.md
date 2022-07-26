@@ -5,4 +5,5 @@
 --- | --- | --- |
 
 ![This is an iphone ](https://github.com/Leelah04/Scribbling-Writer-/blob/main/images%20(2).jpeg)
-[bamikoleronke52@gmail.com ](mailto: bamikoleronke52@gmail.com )
+
+[bamikoleronke52@gmail.com ](mail to:bamikoleronke52@gmail.com )
